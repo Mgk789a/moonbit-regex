@@ -1,4 +1,4 @@
 import {
-  "username/moonbit_regex/internal/ast",
-  "username/moonbit_regex/internal/nfa",
+  "Mgk789a/moonbit_regex/internal/ast",
+  "Mgk789a/moonbit_regex/internal/nfa",
 }
